@@ -11,27 +11,27 @@ export function MainNav() {
       <div className="absolute top-4 right-4">
         <ThemeToggle />
       </div>
-      <div className="container flex h-16 items-center justify-between px-4 md:px-6">
+      <div className="container flex items-center justify-between h-16 px-4 md:px-6">
         <div className="flex items-center gap-2">
           <Link href="/" className="flex items-center gap-2">
-            <BookOpen className="h-6 w-6 text-primary" />
+            <BookOpen className="w-6 h-6 text-primary" />
             <span className="text-xl font-bold text-primary">EduPlat</span>
           </Link>
-          <nav className="hidden md:flex items-center gap-6 ml-6 text-sm font-medium text-muted-foreground">
-            <Link href="/courses" className="hover:text-primary transition-colors">
+          <nav className="items-center hidden gap-6 ml-6 text-sm font-medium md:flex text-muted-foreground">
+            <Link href="/courses" className="transition-colors hover:text-primary">
               Courses
             </Link>
-            <Link href="/instructors" className="hover:text-primary transition-colors">
+            <Link href="/instructors" className="transition-colors hover:text-primary">
               Mentors
             </Link>
-            <Link href="/pricing" className="hover:text-primary transition-colors">
+            <Link href="/pricing" className="transition-colors hover:text-primary">
               Pricing
             </Link>
           </nav>
         </div>
 
         <div className="flex items-center gap-4">
-          <div className="hidden md:flex relative w-full max-w-sm items-center">
+          <div className="relative items-center hidden w-full max-w-sm md:flex">
             <Search className="absolute left-2.5 h-4 w-4 text-muted-foreground" />
             <Input
               type="search"
@@ -39,20 +39,20 @@ export function MainNav() {
               className="w-[200px] lg:w-[300px] pl-9 h-9 bg-secondary/50"
             />
           </div>
-          <div className="hidden md:flex items-center gap-2">
-            <Link href="/login">
-              <Button variant="ghost" size="sm">
+          <div className="items-center hidden gap-2 md:flex">
+            <Link href="/sign-in">
+              <Button variant="ghost" size="sm" className="cursor-pointer">
                 Log in
               </Button>
             </Link>
-            <Link href="/signup">
-              <Button size="sm">Sign up</Button>
+            <Link href="/sign-up">
+              <Button size="sm" className="cursor-pointer">Sign up</Button>
             </Link>
           </div>
           <Sheet>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon" className="md:hidden">
-                <Menu className="h-5 w-5" />
+                <Menu className="w-5 h-5" />
                 <span className="sr-only">Toggle menu</span>
               </Button>
             </SheetTrigger>
@@ -67,9 +67,9 @@ export function MainNav() {
                 <Link href="/pricing" className="text-lg font-medium">
                   Pricing
                 </Link>
-                <div className="h-px bg-border my-2" />
+                <div className="h-px my-2 bg-border" />
                 <Link href="/login">
-                  <Button variant="ghost" className="w-full justify-start">
+                  <Button variant="ghost" className="justify-start w-full">
                     Log in
                   </Button>
                 </Link>
